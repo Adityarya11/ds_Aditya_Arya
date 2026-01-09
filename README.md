@@ -24,7 +24,7 @@ ds_Aditya_arya
 
 ## Notebooks
 
-### Notebook 1
+### Notebook 1 [Link](https://colab.research.google.com/drive/1HXhq5CJVJaEszjev4PsG239IrWmBkOn-?usp=sharing)
 
 - Data cleaning and validation
 - Timestamp alignment
@@ -32,7 +32,7 @@ ds_Aditya_arya
 - Exploratory analysis
 - Statistical testing
 
-### Notebook 2
+### Notebook 2 [link](https://colab.research.google.com/drive/13kRyrzGOqskzWD0u8CPvIzxhbrGW2Ins?usp=sharing)
 
 - Trader-level aggregation
 - Top vs bottom trader analysis
